@@ -1,4 +1,4 @@
-# Japanese prompt Stability-AI/FastChat (5d4f13a) (latest) : 'wandb-japan/llm-leaderboard/mtbench_ja_prompt:v1'
+# From Stability-AI/FastChat (5d4f13a) (latest) : 'wandb-japan/llm-leaderboard/mtbench_ja_prompt:v1'
 # https://github.com/wandb/llm-leaderboard/tree/g-leaderboard?tab=readme-ov-file#preparation-for-mtbench
 pair-math-v1:
   category: math
